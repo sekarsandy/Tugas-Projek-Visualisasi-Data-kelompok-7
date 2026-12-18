@@ -34,16 +34,26 @@ Tugas-Projek-Visualisasi-Data-kelompok-7/
 │   ├── Perbandingan UMP dan Rata-rata Pengeluaran per Kapita.jpeg
 │   └── Peta Kuadran.jpeg
 └── README.md
+```
 
 ## Petunjuk Menjalankan Kode R
 
-1. **Unduh repositori** melalui **Code → Download ZIP** atau `git clone https://github.com/sekarsandy/Tugas-Projek-Visualisasi-Data-kelompok-7.git`.
+1. **Unduh repositori** melalui **Code → Download ZIP** atau jalankan perintah berikut di terminal:
+
+   ```bash
+   git clone [https://github.com/sekarsandy/Tugas-Projek-Visualisasi-Data-kelompok-7.git](https://github.com/sekarsandy/Tugas-Projek-Visualisasi-Data-kelompok-7.git)
+   ```
+
 2. **Pasang paket R** di *Console* RStudio:
+
    ```r
    install.packages(c("readxl", "dplyr", "tidyr", "ggplot2", "ggrepel", "car", "lmtest", "sandwich"))
    ```
-3. **Atur *working directory*** ke folder utama repositori (`Session → Set Working Directory → Choose Directory...`).
-4. **Pastikan path impor data** pada skrip R mengarah ke `01_Data/Dataset_Gabungan_2025.xlsx`, lalu jalankan:
+
+3. **Atur *working directory*** ke folder utama repositori (`Session → Set Working Directory → Choose Directory...`), lalu pilih folder `Tugas-Projek-Visualisasi-Data-kelompok-7`.
+
+4. **Pastikan *path* impor data** di dalam skrip R mengarah ke `Data/Dataset Gabungan 2025 (1).xlsx`, lalu jalankan:
+
    ```r
-   source("02_Kode_R/analisis_sdgs10_2025.R")
+   source("Kode R/project visdat kelompok 7.R")
    ```
